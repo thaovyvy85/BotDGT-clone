@@ -1,0 +1,15 @@
+# Created by .ignore support plugin (hsz.mobi)
+### Python template
+
+# BotDyGNN
+/checkpoints/
+/.idea/
+!/data/Twibot-20/preprocess_twibot20.py
+!/data/Twibot-22/preprocess_twibot22.py
+/data/*
+.venv
+__pycache__
+graph_data
+raw
+/processed/tweets_tensor.pt
+/processed/des_tensor.pt
